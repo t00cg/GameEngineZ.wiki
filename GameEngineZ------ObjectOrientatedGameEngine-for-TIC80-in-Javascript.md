@@ -15,3 +15,11 @@ Javascript OOP-Event-Based GameEngine for [TIC80](https://tic80.com).
 * * OnTriggerEnd
 * * OnDelete
 * GameObjectClasses for Sprites, Natives, UI
+
+### How to create a new project
+Copy freshproject.tic
+or
+Console: 
+1. new js 
+2. copy&paste the engine into the code
+3. save as XYZ.tic
