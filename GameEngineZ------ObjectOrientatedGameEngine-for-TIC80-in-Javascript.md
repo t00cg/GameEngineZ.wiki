@@ -13,7 +13,7 @@ Javascript OOP-Event-Based GameEngine for [TIC80](https://tic80.com).
 * * Init-Event
 * * Update-Event
 * * OnCollisionEvents
-* * OnTriggerEnd
+* * OnTimerEnd
 * * OnDelete
 * GameObjectClasses for Sprites, Natives, UI
 * Camera(Map)-System
