@@ -18,6 +18,8 @@ Javascript OOP-Event-Based GameEngine for [TIC80](https://tic80.com).
 * GameObjectClasses for Sprites, Natives, UI
 * Camera(Map)-System
 * Map-Animation-System
+* Map-Check-System
+* Simple Coding GUI-System
 
 ### How to create a new project
 * Copy freshproject.tic
