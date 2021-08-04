@@ -5,6 +5,7 @@ Javascript OOP-Event-Based GameEngine for [TIC80](https://tic80.com).
 ### Features:
 * Javascript
 * ObjectOrientated
+* Visual Debugging
 * GameObject-Tree (Objects with children)
 * GameObject with Position, Size, Draw-Routine
 * GameObject with Animationssystem 
