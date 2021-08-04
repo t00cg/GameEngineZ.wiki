@@ -6,7 +6,7 @@ Javascript OOP-Event-Based GameEngine for [TIC80](https://tic80.com).
 * Javascript
 * ObjectOrientated
 * GameObject-Tree (Objects with children)
-* GameObject with Position, Size
+* GameObject with Position, Size, Draw-Routine
 * GameObject with Animationssystem 
 * GameObject with Events
 * * Init-Event
@@ -14,6 +14,7 @@ Javascript OOP-Event-Based GameEngine for [TIC80](https://tic80.com).
 * * OnCollisionEvents
 * * OnTriggerEnd
 * * OnDelete
+* Map-Animation-System
 * GameObjectClasses for Sprites, Natives, UI
 
 ### How to create a new project
