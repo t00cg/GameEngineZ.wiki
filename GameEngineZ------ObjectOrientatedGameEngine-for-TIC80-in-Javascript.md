@@ -14,8 +14,9 @@ Javascript OOP-Event-Based GameEngine for [TIC80](https://tic80.com).
 * * OnCollisionEvents
 * * OnTriggerEnd
 * * OnDelete
-* Map-Animation-System
 * GameObjectClasses for Sprites, Natives, UI
+* Camera(Map)-System
+* Map-Animation-System
 
 ### How to create a new project
 * Copy freshproject.tic
