@@ -109,3 +109,4 @@ add this class in the GameEngineCustom
 						this.addGameObject(em);
 ```
 
+**How the engine works, all functions and more examples coming soon.**
