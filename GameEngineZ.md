@@ -36,6 +36,11 @@ Next Game: XTypes (ShootEmUp)
 
 ### Minimal project
 
+create a new class based on the gameengine and use init-methode and update-methode to create your objects.
+everything is based on gameobject. add them to the engine with this.addGameObject(). the gameengine now looks for displaying or updating.
+
+the following examples add a gameobject and overwrites locally. of course you could use a correct derived class .-)
+
 ```
 // INIT ENGINE AND EMBED IT ... 
 var gameEngine = new GameEngineCustom();
@@ -52,21 +57,21 @@ function TIC()
 function GameEngineCustom() {
   GameEngineZ.call(this);			
 
-		this.player = null;
-	
-	 this.init = function() { 
-						// overwriting local gameobjects
-						var obj = new GameObject();
-						obj.name = "enemy";
-						obj.x=40;obj.y=40;
-						obj.addAnimValues( "idle",1,1,288,-1,1000);
-						this.addGameObject(obj);						
-						this.player = obj;
-		}
+this.player = null;
+
+ this.init = function() { 
+		// overwriting local gameobjects
+		var obj = new GameObject();
+		obj.name = "enemy";
+		obj.x=40;obj.y=40;
+		obj.addAnimValues( "idle",1,1,288,-1,1000);
+                this.addGameObject(obj);
+		this.player = obj;
+	}
 		
   this.update = function() {
-						if(btn(2)) this.player.x--; 					
-		}
+		if(btn(2)) this.player.x--; 					
+	}
 }	
-```			
+```				
 
