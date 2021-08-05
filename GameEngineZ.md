@@ -24,7 +24,7 @@ Javascript OOP-Event-Based GameEngine for [TIC80](https://tic80.com).
 * Simple Coding GUI-System
 
 ### How to create a new project
-* Copy freshproject.tic
+* Copy gameenginez.tic
 * or
 * Console: 
 * 1. new js 
