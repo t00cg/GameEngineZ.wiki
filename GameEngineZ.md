@@ -67,8 +67,7 @@ Next Game: XTypes (ShootEmUp)
   `this.update = function() {`
 						`if(btn(2)) this.player.x--; 					`
 		`}`
-`}				`
-
+`}`
 
 
 ### Add an object to the system
