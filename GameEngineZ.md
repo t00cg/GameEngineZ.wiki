@@ -37,37 +37,37 @@ Next Game: XTypes (ShootEmUp)
 ### Minimal project
 
 
-// INIT ENGINE AND EMBED IT ... 
-var gameEngine = new GameEngineCustom();
-gameEngine.init(); 
+`// INIT ENGINE AND EMBED IT ... `
+`var gameEngine = new GameEngineCustom();`
+`gameEngine.init(); `
 
-function TIC()
-{
-  gameEngine.updateTic(); 
-}
+`function TIC()`
+`{`
+  `gameEngine.updateTic(); `
+`}`
 
-// --------------
-// CustomClasses
-// --------------
-function GameEngineCustom() {
-  GameEngineZ.call(this);			
+`// --------------`
+`// CustomClasses`
+`// --------------`
+`function GameEngineCustom() {`
+  `GameEngineZ.call(this);			`
 
-		this.player = null;
+		`this.player = null;`
 	
-	 this.init = function() { 
-						// overwriting local gameobjects
-						var obj = new GameObject();
-						obj.name = "enemy";
-						obj.x=40;obj.y=40;
-						obj.addAnimValues( "idle",1,1,288,-1,1000);
-						this.addGameObject(obj);						
-						this.player = obj;
-		}
+	 `this.init = function() { `
+						`// overwriting local gameobjects`
+						`var obj = new GameObject();`
+						`obj.name = "enemy";`
+						`obj.x=40;obj.y=40;`
+						`obj.addAnimValues( "idle",1,1,288,-1,1000);`
+						`this.addGameObject(obj);						`
+						`this.player = obj;`
+		`}`
 		
-  this.update = function() {
-						if(btn(2)) this.player.x--; 					
-		}
-}				
+  `this.update = function() {`
+						`if(btn(2)) this.player.x--; 					`
+		`}`
+`}				`
 
 
 
