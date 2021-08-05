@@ -75,3 +75,37 @@ this.player = null;
 }	
 ```				
 
+### More complex work with Classes
+
+Enemy Class
+
+```
+function Enemy() {
+  GameObject.call(this);
+
+		this.vx = -0.5;
+		this.vy = 0.0;
+		
+  this.start = function() {
+					this.category = "enemy";
+					this.addAnimValues( "idle",1,1,320,322,1);								 
+		}		
+  this.update = function() {
+				this.x = this.x+this.vx;
+				this.y = this.y+this.vy;
+		}
+		this.onCollision = function( obj ){
+				this.delete();
+		}		
+}
+```
+
+add this class in the GameEngineCustom
+
+```
+			var em = new Enemy();
+						em.x = 200; 
+						em.y=40;
+						this.addGameObject(em);
+```
+
